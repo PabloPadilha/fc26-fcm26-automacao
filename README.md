@@ -73,3 +73,5 @@ Scripts principais:
 - `Monitor_FileLock.ps1` — diagnóstico de locks de arquivo via Sysinternals `handle.exe`
 
 Para o relatório técnico completo (problemas enfrentados, causa raiz e solução de cada um), veja [`Relatorio_Tecnico_FC26_Automacao.md`](FC26_GitHub_Doc/Relatorio_Tecnico_FC26_Automacao.md).
+
+> **Nota:** a pasta `fonts/` (tipografia CruyffSans usada pela interface) não é publicada neste repositório por não ter licença de redistribuição — ela é de propriedade da EA e usada apenas localmente. Para rodar o projeto com a identidade visual completa, adicione seus próprios arquivos de fonte em `fonts/` (o launcher já tem fallback automático para fontes nativas do Windows caso a pasta não exista).
