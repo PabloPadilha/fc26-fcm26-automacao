@@ -1,0 +1,8 @@
+backups/
+logs/
+state/
+*.log
+dist/
+build/
+__pycache__/
+*.pyc
